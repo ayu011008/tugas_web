@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Piket MBG - SMK Telkom Makassar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>SISTEM PIKET MBG</h1>
+    <p>SMK Telkom Makassar | Portal Manajemen Kedisiplinan Petugas</p>
+</header>
+
+<hr>
+
+<div class="container">
+    <section>
+        <h2>1. Jadwal Petugas Mingguan</h2>
+        <p>Berikut adalah daftar petugas piket MBG. Harap melaksanakan tugas tepat waktu.</p>
+        
+        <table border="1" cellpadding="10" cellspacing="0" width="100%">
+            <thead>
+                <tr>
+                    <th>Hari</th>
+                    <th>Petugas Ambil (11:30)</th>
+                    <th>Petugas Kembali (Selesai)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Senin</strong></td>
+                    <td>Aini, Nailah, Arvahlino, Ikhsan, Rafi Atallah</td>
+                    <td>Revano Aditya, Alwi, Ayu Ningtiyas, Adis</td>
+                </tr>
+                <tr>
+                    <td><strong>Selasa</strong></td>
+                    <td>Khalisa Makaila, Dwi Auliya, Alifah, Videlta Maysharon, Abrar</td>
+                    <td>Andyka, Rasya, Ishak Alhasani, Faudzan</td>
+                </tr>
+                <tr>
+                    <td><strong>Rabu</strong></td>
+                    <td>Rafif, Yosua, Rayyan, Aldian</td>
+                    <td>Meilani, Timothy, Reza, Rafa Taufiq</td>
+                </tr>
+                <tr>
+                    <td><strong>Kamis</strong></td>
+                    <td>Radyat, Afdal, Rafa Ghaisan, Fany Aulia</td>
+                    <td>Alisha, Syits, Sayyid, Alif</td>
+                </tr>
+                <tr class="maintenance">
+                    <td><strong>Jumat</strong></td>
+                    <td colspan="2">EVALUASI DAN BERSIH-BERSIH AREA MBG</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <hr>
+
+    <section>
+        <h2>2. Update Petugas Baru</h2>
+        <p>Gunakan form ini untuk memperbarui data petugas jika ada perubahan jadwal.</p>
+        
+        <form action="#" method="POST">
+            <div>
+                <label for="hari">Pilih Hari:</label>
+                <select id="hari" name="hari">
+                    <option value="Senin">Senin</option>
+                    <option value="Selasa">Selasa</option>
+                    <option value="Rabu">Rabu</option>
+                    <option value="Kamis">Kamis</option>
+                    <option value="Jumat">Jumat</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="petugas">Nama Petugas:</label>
+                <input type="text" id="petugas" name="petugas" placeholder="Masukkan nama lengkap..." required>
+            </div>
+
+            <div>
+                <label>Kategori Tugas:</label><br>
+                <input type="radio" id="ambil" name="kategori" value="ambil" checked>
+                <label for="ambil" style="display:inline; font-weight:normal;">Petugas Ambil</label><br>
+                <input type="radio" id="kembali" name="kategori" value="kembali">
+                <label for="kembali" style="display:inline; font-weight:normal;">Petugas Kembali</label>
+            </div>
+
+            <button type="submit">UPDATE JADWAL PIKET</button>
+        </form>
+    </section>
+</div>
+
+<hr>
+
+<footer>
+    <p>Dibuat oleh <strong>Ayu Ningtiyas</strong> - XI TKJ1</p>
+    <p>SMK Telkom Makassar | 2026</p>
+</footer>
+
+</body>
+</html>
